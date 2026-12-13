@@ -25,3 +25,27 @@ try output.generate(.{ .file = "~/.config/app/kosm.css" }, .{ .kosm = .{ .tab_ba
 
 `block` writes the same text between `/* kosm:begin <id> */` and `/* kosm:end */` in a CSS file
 you otherwise write by hand.
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
